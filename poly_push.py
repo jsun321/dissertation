@@ -132,10 +132,10 @@ class PolyPushScenario(BaseScenario):
             (box.lin_dist < self.lin_epsilon) & (box.ang_dist < self.ang_epsilon)
             for box in self.boxes
         ]
-        e = torch.stack(on_goal, dim=-1).all(dim=-1)
-        if e.any():
-            print(e.nonzero().squeeze(-1))
-        return e
+        return torch.stack(on_goal, dim=-1).all(dim=-1)
+        # if e.any():
+        #     print(e.nonzero().squeeze(-1))
+        # return e
 
     @staticmethod
     def angle_diff(goal_rot, rot, period=math.pi):
