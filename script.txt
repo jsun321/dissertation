@@ -1,0 +1,1 @@
+python mappo.py --env-name poly_push --device cuda --total-timesteps 36000000 --vmas-num-envs 300 --vmas-max-steps 600 --vmas-n-agents 2 --vmas-n-boxes 1 --ppo-epochs 15 --ppo-minibatch-size 4096 --ppo-clip 0.2 --gamma 0.99 --gae-lambda 0.9 --entropy-coef 0.001 --no-normalize-reward --no-normalize-advantage
